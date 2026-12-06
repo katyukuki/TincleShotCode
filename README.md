@@ -15,6 +15,7 @@ TinCLE のショートコーディング作品集です。
 | fps8.c | 8行 | レイキャストFPS。8×8の迷路を進み、追ってくる敵を撃つ。ESCAPEモードは5体撃破か出口到達でクリア、ENDLESSモードはスコアアタック |
 | needle8.c | 8行 | タイミングゲーム「NEEDLE STOP」。左右に往復する針をSPACEで止める。金の帯で+100、銀の帯で+50。10ヒットでクリア、3ミスでゲームオーバー。ヒットするたびに針が速くなる |
 | pary.c | 8行 | パリィタイミングゲーム「ISSEN PARRY」。右から飛んでくる敵の攻撃を、目の前でSPACE／クリックで弾き返す。10回弾くとクリア、1回でも通すとゲームオーバー。弾くたびに敵が速くなる |
+| pong-rally.bas | 8行 | Pong「PONG RALLY」。左パドル（あなた）とCPUパドルの対戦、5点先取。パドルの当たる位置で返球の角度が変わる。Babka（ORB BASIC）製 |
 
 行数は物理行（ファイルの行数そのもの）で数えています。
 
@@ -27,6 +28,7 @@ TinCLE のショートコーディング作品集です。
 - **fps8.c**: ←→（A/D） 旋回 / ↑↓（W/S） 前進・後退 / SPACE・画面中央クリック 射撃 / タイトルで SPACE・左クリック ESCAPEモード、R・右クリック ENDLESSモード / マウスだけでも移動可
 - **needle8.c**: SPACE 針を止める / タイトル・クリア・ゲームオーバー後は SPACE で開始・リスタート
 - **pary.c**: SPACE・左クリック パリィ / タイトル・結果画面では SPACE・クリックで開始・タイトルへ戻る
+- **pong-rally.bas**: ↑↓ パドル移動 / SPACE 開始・リスタート
 
 ## ビルドと実行
 
@@ -36,6 +38,8 @@ C の6本（puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.c）�
 - Web: emcass（TinCLE 公式の Web ビルド用ツール）でビルド
 
 danmaku.js は、TinCLE の Web ページにある `tinclecanvas`（400×480）で動く前提のスクリプトです。単体で試す場合は、`<canvas id="tinclecanvas" width="400" height="480">` のあるページで読み込んでください。
+
+pong-rally.bas は Babka（ORB BASIC）のプログラムです。TinCLE + Babka のホストに `AUTOEXEC.BAS` として置いて実行します。
 
 ## ライセンス
 
@@ -64,6 +68,7 @@ Short-coding is "code golf" (the game of writing the shortest code in bytes). It
 | fps8.c | 8 lines | A raycasting FPS. Fight through an 8×8 maze against an enemy that hunts you down. ESCAPE mode: defeat 5 enemies or reach the exit to clear; ENDLESS mode: score attack |
 | needle8.c | 8 lines | Timing game "NEEDLE STOP". A needle sweeps back and forth across a bar — press SPACE to stop it in the zones. Gold +100, silver +50. 10 hits to clear, 3 misses and it's game over. The needle speeds up with every hit |
 | pary.c | 8 lines | Parry timing game "ISSEN PARRY". An enemy attack flies in from the right — parry it with SPACE or a click just before it reaches you. 10 parries to clear; let even one through and it's game over. The enemy speeds up with every parry |
+| pong-rally.bas | 8 lines | Pong, "PONG RALLY". Your paddle (left) vs the CPU paddle, first to 5 points. Where the ball strikes the paddle changes the return angle. Written in Babka (ORB BASIC) |
 
 Line counts are physical lines — the number of lines in the file itself.
 
@@ -76,6 +81,7 @@ Line counts are physical lines — the number of lines in the file itself.
 - **fps8.c**: ←→ or A/D to turn / ↑↓ or W/S to move forward and back / SPACE or click the center of the screen to shoot / on the title screen, SPACE or left click for ESCAPE mode, R or right click for ENDLESS mode / mouse-only movement also works
 - **needle8.c**: SPACE to stop the needle / on the title, clear and game-over screens, SPACE starts or restarts
 - **pary.c**: SPACE or left click to parry / on the title and result screens, SPACE or click to start or return to the title
+- **pong-rally.bas**: ↑↓ to move the paddle / SPACE to start or restart
 
 ## Building and running
 
@@ -85,6 +91,8 @@ The six C files (puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.
 - Web: build with emcass (TinCLE's official Web build tool)
 
 danmaku.js is a script meant to run on the `tinclecanvas` element (400×480) of a TinCLE Web page. To try it on its own, load it in a page that has `<canvas id="tinclecanvas" width="400" height="480">`.
+
+pong-rally.bas is a Babka (ORB BASIC) program. Place it as `AUTOEXEC.BAS` in a TinCLE + Babka host to run it.
 
 ## License
 
