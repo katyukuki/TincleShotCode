@@ -18,6 +18,8 @@ TinCLE のショートコーディング作品集です。
 | pong-rally.bas | 8行 | Pong「PONG RALLY」。左パドル（あなた）とCPUパドルの対戦、5点先取。パドルの当たる位置で返球の角度が変わる。Babka（ORB BASIC）製 |
 | tiny-golf.bas | 8行 | ゴルフ「TINY GOLF」。角度とパワーを止めて打つ5ホールのゴルフ。スコアは打数の合計（少ないほど良い）。1ホール6打を超えるとゲームオーバー。Babka（ORB BASIC）製 |
 | maze-chase.bas | 8行 | 迷路アクション「MAZE CHASE」。コイン8枚を全部集めるとクリア。追ってくるゴーストに当たるとライフ減（3つまで）、制限時間60秒。Babka（ORB BASIC）製 |
+| sokoban.bas | 8行 | 倉庫番「SOKOBAN」。4つの荷物を全てゴールへ押して乗せればクリア。200手の制限あり。Babka（ORB BASIC）製 |
+| claw-catcher.bas | 8行 | クレーンゲーム「CLAW CATCHER」。クレーンを動かして爪を下ろし、景品を5個取ればクリア。空振り3回でゲームオーバー。Babka（ORB BASIC）製 |
 
 行数は物理行（ファイルの行数そのもの）で数えています。
 
@@ -33,6 +35,8 @@ TinCLE のショートコーディング作品集です。
 - **pong-rally.bas**: ↑↓ パドル移動 / SPACE 開始・リスタート
 - **tiny-golf.bas**: SPACE 角度決定→パワー決定→ショット / タイトル・結果画面では SPACE で開始・リスタート
 - **maze-chase.bas**: カーソルキー 移動 / SPACE 開始・リスタート
+- **sokoban.bas**: カーソルキー 移動 / SPACE 開始・リスタート
+- **claw-catcher.bas**: ←→ クレーン移動 / SPACE 爪を下ろす・開始・リスタート
 
 ## ビルドと実行
 
@@ -43,7 +47,7 @@ C の6本（puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.c）�
 
 danmaku.js は、TinCLE の Web ページにある `tinclecanvas`（400×480）で動く前提のスクリプトです。単体で試す場合は、`<canvas id="tinclecanvas" width="400" height="480">` のあるページで読み込んでください。
 
-pong-rally.bas / tiny-golf.bas / maze-chase.bas は Babka（ORB BASIC）のプログラムです。TinCLE + Babka のホストに `AUTOEXEC.BAS` として置いて実行します。
+pong-rally.bas / tiny-golf.bas / maze-chase.bas / sokoban.bas / claw-catcher.bas は Babka（ORB BASIC）のプログラムです。TinCLE + Babka のホストに `AUTOEXEC.BAS` として置いて実行します。
 
 ## ライセンス
 
@@ -75,6 +79,8 @@ Short-coding is "code golf" (the game of writing the shortest code in bytes). It
 | pong-rally.bas | 8 lines | Pong, "PONG RALLY". Your paddle (left) vs the CPU paddle, first to 5 points. Where the ball strikes the paddle changes the return angle. Written in Babka (ORB BASIC) |
 | tiny-golf.bas | 8 lines | Golf, "TINY GOLF". Five holes — stop the swinging angle, then the power, and shoot. Your score is your total strokes (lower is better); more than 6 strokes on a hole ends the game. Written in Babka (ORB BASIC) |
 | maze-chase.bas | 8 lines | Maze action, "MAZE CHASE". Collect all 8 coins in the maze to clear it. A ghost chases you — getting caught costs a life (3 lives), and the time limit is 60 seconds. Written in Babka (ORB BASIC) |
+| sokoban.bas | 8 lines | Sokoban, "SOKOBAN". Push all 4 boxes onto the goals to clear it, within a 200-move limit. Written in Babka (ORB BASIC) |
+| claw-catcher.bas | 8 lines | Crane game, "CLAW CATCHER". Move the crane and drop the claw to grab prizes — 5 prizes to clear, 3 misses and it's game over. Written in Babka (ORB BASIC) |
 
 Line counts are physical lines — the number of lines in the file itself.
 
@@ -90,6 +96,8 @@ Line counts are physical lines — the number of lines in the file itself.
 - **pong-rally.bas**: ↑↓ to move the paddle / SPACE to start or restart
 - **tiny-golf.bas**: SPACE to lock the angle, then the power, then shoot / on the title and result screens, SPACE starts or restarts
 - **maze-chase.bas**: Arrow keys to move / SPACE to start or restart
+- **sokoban.bas**: Arrow keys to move / SPACE to start or restart
+- **claw-catcher.bas**: ←→ to move the crane / SPACE to drop the claw, start or restart
 
 ## Building and running
 
@@ -100,7 +108,7 @@ The six C files (puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.
 
 danmaku.js is a script meant to run on the `tinclecanvas` element (400×480) of a TinCLE Web page. To try it on its own, load it in a page that has `<canvas id="tinclecanvas" width="400" height="480">`.
 
-pong-rally.bas, tiny-golf.bas and maze-chase.bas are Babka (ORB BASIC) programs. Place one as `AUTOEXEC.BAS` in a TinCLE + Babka host to run it.
+pong-rally.bas, tiny-golf.bas, maze-chase.bas, sokoban.bas and claw-catcher.bas are Babka (ORB BASIC) programs. Place one as `AUTOEXEC.BAS` in a TinCLE + Babka host to run it.
 
 ## License
 
