@@ -20,6 +20,7 @@ TinCLE のショートコーディング作品集です。
 | maze-chase.bas | 8行 | 迷路アクション「MAZE CHASE」。コイン8枚を全部集めるとクリア。追ってくるゴーストに当たるとライフ減（3つまで）、制限時間60秒。Babka（ORB BASIC）製 |
 | sokoban.bas | 8行 | 倉庫番「SOKOBAN」。4つの荷物を全てゴールへ押して乗せればクリア。200手の制限あり。Babka（ORB BASIC）製 |
 | claw-catcher.bas | 8行 | クレーンゲーム「CLAW CATCHER」。クレーンを動かして爪を下ろし、景品を5個取ればクリア。空振り3回でゲームオーバー。Babka（ORB BASIC）製 |
+| type-fall.bas | 8行 | タイピングゲーム「TYPE FALL」。落ちてくる文字が底に着く前に、同じ文字のキーを打つ。1文字+10点、15ヒットでクリア、3ミスでゲームオーバー。ヒットするたびに落下が速くなる。Babka（ORB BASIC）製 |
 
 行数は物理行（ファイルの行数そのもの）で数えています。
 
@@ -37,6 +38,7 @@ TinCLE のショートコーディング作品集です。
 - **maze-chase.bas**: カーソルキー 移動 / SPACE 開始・リスタート
 - **sokoban.bas**: カーソルキー 移動 / SPACE 開始・リスタート
 - **claw-catcher.bas**: ←→ クレーン移動 / SPACE 爪を下ろす・開始・リスタート
+- **type-fall.bas**: 文字キー 落ちてくる文字を打つ / SPACE 開始・リスタート
 
 ## ビルドと実行
 
@@ -47,7 +49,7 @@ C の6本（puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.c）�
 
 danmaku.js は、TinCLE の Web ページにある `tinclecanvas`（400×480）で動く前提のスクリプトです。単体で試す場合は、`<canvas id="tinclecanvas" width="400" height="480">` のあるページで読み込んでください。
 
-pong-rally.bas / tiny-golf.bas / maze-chase.bas / sokoban.bas / claw-catcher.bas は Babka（ORB BASIC）のプログラムです。TinCLE + Babka のホストに `AUTOEXEC.BAS` として置いて実行します。
+pong-rally.bas / tiny-golf.bas / maze-chase.bas / sokoban.bas / claw-catcher.bas / type-fall.bas は Babka（ORB BASIC）のプログラムです。TinCLE + Babka のホストに `AUTOEXEC.BAS` として置いて実行します。
 
 ## ライセンス
 
@@ -81,6 +83,7 @@ Short-coding is "code golf" (the game of writing the shortest code in bytes). It
 | maze-chase.bas | 8 lines | Maze action, "MAZE CHASE". Collect all 8 coins in the maze to clear it. A ghost chases you — getting caught costs a life (3 lives), and the time limit is 60 seconds. Written in Babka (ORB BASIC) |
 | sokoban.bas | 8 lines | Sokoban, "SOKOBAN". Push all 4 boxes onto the goals to clear it, within a 200-move limit. Written in Babka (ORB BASIC) |
 | claw-catcher.bas | 8 lines | Crane game, "CLAW CATCHER". Move the crane and drop the claw to grab prizes — 5 prizes to clear, 3 misses and it's game over. Written in Babka (ORB BASIC) |
+| type-fall.bas | 8 lines | Typing game, "TYPE FALL". Type the falling letter's key before it hits the bottom. +10 per letter, 15 hits to clear, 3 misses and it's game over. The fall speeds up with every hit. Written in Babka (ORB BASIC) |
 
 Line counts are physical lines — the number of lines in the file itself.
 
@@ -98,6 +101,7 @@ Line counts are physical lines — the number of lines in the file itself.
 - **maze-chase.bas**: Arrow keys to move / SPACE to start or restart
 - **sokoban.bas**: Arrow keys to move / SPACE to start or restart
 - **claw-catcher.bas**: ←→ to move the crane / SPACE to drop the claw, start or restart
+- **type-fall.bas**: Letter keys to type the falling letter / SPACE to start or restart
 
 ## Building and running
 
@@ -108,7 +112,7 @@ The six C files (puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.
 
 danmaku.js is a script meant to run on the `tinclecanvas` element (400×480) of a TinCLE Web page. To try it on its own, load it in a page that has `<canvas id="tinclecanvas" width="400" height="480">`.
 
-pong-rally.bas, tiny-golf.bas, maze-chase.bas, sokoban.bas and claw-catcher.bas are Babka (ORB BASIC) programs. Place one as `AUTOEXEC.BAS` in a TinCLE + Babka host to run it.
+pong-rally.bas, tiny-golf.bas, maze-chase.bas, sokoban.bas, claw-catcher.bas and type-fall.bas are Babka (ORB BASIC) programs. Place one as `AUTOEXEC.BAS` in a TinCLE + Babka host to run it.
 
 ## License
 
