@@ -21,6 +21,8 @@ TinCLE のショートコーディング作品集です。
 | sokoban.bas | 8行 | 倉庫番「SOKOBAN」。4つの荷物を全てゴールへ押して乗せればクリア。200手の制限あり。Babka（ORB BASIC）製 |
 | claw-catcher.bas | 8行 | クレーンゲーム「CLAW CATCHER」。クレーンを動かして爪を下ろし、景品を5個取ればクリア。空振り3回でゲームオーバー。Babka（ORB BASIC）製 |
 | type-fall.bas | 8行 | タイピングゲーム「TYPE FALL」。落ちてくる文字が底に着く前に、同じ文字のキーを打つ。1文字+10点、15ヒットでクリア、3ミスでゲームオーバー。ヒットするたびに落下が速くなる。Babka（ORB BASIC）製 |
+| pyramid8.c | 8行 | ピラミッドアクション「NAZO NO PYRAMID」。ラクダを左右に動かし、両側から登ってくる敵をキャッチ（+10）。500点でピラミッド内部に入れるようになり、お宝を持って左端の相棒に届けると+500。敵を頂点まで逃がすとミス、3ミスでゲームオーバー。敵の登る速度はスコアで上がる |
+| road8.c | 8行 | ドライブゲーム「ROAD RUSH」。3車線を左右に移動して赤い車をよける。2000m走り切ればクリア、3回ぶつかるとゲームオーバー。進むほどスピードが上がる |
 
 行数は物理行（ファイルの行数そのもの）で数えています。
 
@@ -39,12 +41,14 @@ TinCLE のショートコーディング作品集です。
 - **sokoban.bas**: カーソルキー 移動 / SPACE 開始・リスタート
 - **claw-catcher.bas**: ←→ クレーン移動 / SPACE 爪を下ろす・開始・リスタート
 - **type-fall.bas**: 文字キー 落ちてくる文字を打つ / SPACE 開始・リスタート
+- **pyramid8.c**: ←→ ラクダ移動 / SPACE 開始・リスタート
+- **road8.c**: ←→ 車線変更 / SPACE 開始・リスタート
 
 ## ビルドと実行
 
-C の6本（puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.c）は、TinCLE 配布パッケージの構成（ソースの隣に `libs/` がある状態）でビルドします。Windows / Web の両対応です。
+C の8本（puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.c / pyramid8.c / road8.c）は、TinCLE 配布パッケージの構成（ソースの隣に `libs/` がある状態）でビルドします。Windows / Web の両対応です。
 
-- Windows: `tinclec puzzle.exe puzzle.c`（rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.c も同様）
+- Windows: `tinclec puzzle.exe puzzle.c`（rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.c / pyramid8.c / road8.c も同様）
 - Web: emcass（TinCLE 公式の Web ビルド用ツール）でビルド
 
 danmaku.js は、TinCLE の Web ページにある `tinclecanvas`（400×480）で動く前提のスクリプトです。単体で試す場合は、`<canvas id="tinclecanvas" width="400" height="480">` のあるページで読み込んでください。
@@ -84,6 +88,8 @@ Short-coding is "code golf" (the game of writing the shortest code in bytes). It
 | sokoban.bas | 8 lines | Sokoban, "SOKOBAN". Push all 4 boxes onto the goals to clear it, within a 200-move limit. Written in Babka (ORB BASIC) |
 | claw-catcher.bas | 8 lines | Crane game, "CLAW CATCHER". Move the crane and drop the claw to grab prizes — 5 prizes to clear, 3 misses and it's game over. Written in Babka (ORB BASIC) |
 | type-fall.bas | 8 lines | Typing game, "TYPE FALL". Type the falling letter's key before it hits the bottom. +10 per letter, 15 hits to clear, 3 misses and it's game over. The fall speeds up with every hit. Written in Babka (ORB BASIC) |
+| pyramid8.c | 8 lines | Pyramid action, "NAZO NO PYRAMID". Move the camel left and right to catch the enemies climbing up from both sides (+10). At 500 points the pyramid opens — fetch the treasure inside and carry it to your buddy on the left for +500. Let an enemy reach the top and it's a miss; 3 misses and it's game over. The enemies climb faster as your score rises |
+| road8.c | 8 lines | Driving game, "ROAD RUSH". Switch between 3 lanes to dodge the red cars. Drive 2000m to clear it; 3 crashes and it's game over. The longer you drive, the faster it gets |
 
 Line counts are physical lines — the number of lines in the file itself.
 
@@ -102,12 +108,14 @@ Line counts are physical lines — the number of lines in the file itself.
 - **sokoban.bas**: Arrow keys to move / SPACE to start or restart
 - **claw-catcher.bas**: ←→ to move the crane / SPACE to drop the claw, start or restart
 - **type-fall.bas**: Letter keys to type the falling letter / SPACE to start or restart
+- **pyramid8.c**: ←→ to move the camel / SPACE to start or restart
+- **road8.c**: ←→ to change lanes / SPACE to start or restart
 
 ## Building and running
 
-The six C files (puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.c) build in the TinCLE distribution layout, with `libs/` next to the source. They support both Windows and Web.
+The eight C files (puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.c / pyramid8.c / road8.c) build in the TinCLE distribution layout, with `libs/` next to the source. They support both Windows and Web.
 
-- Windows: `tinclec puzzle.exe puzzle.c` (same for rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.c)
+- Windows: `tinclec puzzle.exe puzzle.c` (same for rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.c / pyramid8.c / road8.c)
 - Web: build with emcass (TinCLE's official Web build tool)
 
 danmaku.js is a script meant to run on the `tinclecanvas` element (400×480) of a TinCLE Web page. To try it on its own, load it in a page that has `<canvas id="tinclecanvas" width="400" height="480">`.
