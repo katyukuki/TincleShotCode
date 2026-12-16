@@ -25,6 +25,8 @@ TinCLE のショートコーディング作品集です。
 | road8.c | 8行 | ドライブゲーム「ROAD RUSH」。3車線を左右に移動して赤い車をよける。2000m走り切ればクリア、3回ぶつかるとゲームオーバー。進むほどスピードが上がる |
 | shoot8.c | 8行 | シューティング「STAR DIVE」。矢印キーで自機を動かし（弾は自動発射）、降ってくる隕石船を撃ち落とす。1機+10点、30機撃墜でクリア、3回当たるとゲームオーバー。撃墜するほど敵の出現が速くなる |
 | pkshoot8.c | 8行 | PK戦「PK SHOOTOUT」。左・真ん中・右から狙いを選んでシュート。キーパーは左右に動き続けるので、いない所を狙う。5本中3ゴールでクリア |
+| fruit-catch.bas | 8行 | 落下キャッチ「FRUIT CATCH」。カゴを左右に動かして落ちてくる果物をキャッチ。1個+10点、10個でクリア、3回落とすとゲームオーバー。キャッチするほど落下が速くなる。Babka（ORB BASIC）製 |
+| moon-lander.bas | 8行 | 着陸ゲーム「MOON LANDER」。噴射で減速しながら黄色いパッドにゆっくり着陸する。5回着陸でクリア（パッドはだんだん狭くなる）、3回墜落でゲームオーバー。Babka（ORB BASIC）製 |
 
 行数は物理行（ファイルの行数そのもの）で数えています。
 
@@ -47,6 +49,8 @@ TinCLE のショートコーディング作品集です。
 - **road8.c**: ←→ 車線変更 / SPACE 開始・リスタート
 - **shoot8.c**: 矢印キー 自機移動（弾は自動発射）/ SPACE 開始・リスタート
 - **pkshoot8.c**: ←→ 狙い / SPACE シュート・開始・リスタート
+- **fruit-catch.bas**: ←→ カゴ移動 / SPACE 開始・リスタート
+- **moon-lander.bas**: ←→ 横移動 / SPACE 噴射・開始・リスタート
 
 ## ビルドと実行
 
@@ -57,7 +61,7 @@ C の10本（puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.c / 
 
 danmaku.js は、TinCLE の Web ページにある `tinclecanvas`（400×480）で動く前提のスクリプトです。単体で試す場合は、`<canvas id="tinclecanvas" width="400" height="480">` のあるページで読み込んでください。
 
-pong-rally.bas / tiny-golf.bas / maze-chase.bas / sokoban.bas / claw-catcher.bas / type-fall.bas は Babka（ORB BASIC）のプログラムです。TinCLE + Babka のホストに `AUTOEXEC.BAS` として置いて実行します。
+pong-rally.bas / tiny-golf.bas / maze-chase.bas / sokoban.bas / claw-catcher.bas / type-fall.bas / fruit-catch.bas / moon-lander.bas は Babka（ORB BASIC）のプログラムです。TinCLE + Babka のホストに `AUTOEXEC.BAS` として置いて実行します。
 
 ## ライセンス
 
@@ -96,6 +100,8 @@ Short-coding is "code golf" (the game of writing the shortest code in bytes). It
 | road8.c | 8 lines | Driving game, "ROAD RUSH". Switch between 3 lanes to dodge the red cars. Drive 2000m to clear it; 3 crashes and it's game over. The longer you drive, the faster it gets |
 | shoot8.c | 8 lines | Shooter, "STAR DIVE". Move your ship with the arrow keys (firing is automatic) and shoot down the falling meteor ships. +10 per ship, 30 kills to clear, 3 hits and it's game over. Enemies arrive faster as your kill count rises |
 | pkshoot8.c | 8 lines | Penalty shootout, "PK SHOOTOUT". Pick left, center or right and shoot. The keeper keeps moving side to side, so aim where he isn't. Score 3 of 5 to clear it |
+| fruit-catch.bas | 8 lines | Falling-fruit catcher, "FRUIT CATCH". Move the basket left and right to catch the falling fruit. +10 per fruit, 10 catches to clear, 3 drops and it's game over. The fruit falls faster with every catch. Written in Babka (ORB BASIC) |
+| moon-lander.bas | 8 lines | Lunar landing, "MOON LANDER". Fire the thruster to slow your descent and land gently on the yellow pad. 5 landings to clear (the pad gets narrower each time), 3 crashes and it's game over. Written in Babka (ORB BASIC) |
 
 Line counts are physical lines — the number of lines in the file itself.
 
@@ -118,6 +124,8 @@ Line counts are physical lines — the number of lines in the file itself.
 - **road8.c**: ←→ to change lanes / SPACE to start or restart
 - **shoot8.c**: Arrow keys to move (firing is automatic) / SPACE to start or restart
 - **pkshoot8.c**: ←→ to aim / SPACE to shoot, start or restart
+- **fruit-catch.bas**: ←→ to move the basket / SPACE to start or restart
+- **moon-lander.bas**: ←→ to move sideways / SPACE for thrust, start or restart
 
 ## Building and running
 
@@ -128,7 +136,7 @@ The ten C files (puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.
 
 danmaku.js is a script meant to run on the `tinclecanvas` element (400×480) of a TinCLE Web page. To try it on its own, load it in a page that has `<canvas id="tinclecanvas" width="400" height="480">`.
 
-pong-rally.bas, tiny-golf.bas, maze-chase.bas, sokoban.bas, claw-catcher.bas and type-fall.bas are Babka (ORB BASIC) programs. Place one as `AUTOEXEC.BAS` in a TinCLE + Babka host to run it.
+pong-rally.bas, tiny-golf.bas, maze-chase.bas, sokoban.bas, claw-catcher.bas, type-fall.bas, fruit-catch.bas and moon-lander.bas are Babka (ORB BASIC) programs. Place one as `AUTOEXEC.BAS` in a TinCLE + Babka host to run it.
 
 ## License
 
