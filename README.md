@@ -26,6 +26,15 @@ TinCLE のショートコーディング作品集です。
 | shoot8.c | 8行 | シューティング「STAR DIVE」。矢印キーで自機を動かし（弾は自動発射）、降ってくる隕石船を撃ち落とす。1機+10点、30機撃墜でクリア、3回当たるとゲームオーバー。撃墜するほど敵の出現が速くなる |
 | pkshoot8.c | 8行 | PK戦「PK SHOOTOUT」。左・真ん中・右から狙いを選んでシュート。キーパーは左右に動き続けるので、いない所を狙う。5本中3ゴールでクリア |
 | fruit-catch.bas | 8行 | 落下キャッチ「FRUIT CATCH」。カゴを左右に動かして落ちてくる果物をキャッチ。1個+10点、10個でクリア、3回落とすとゲームオーバー。キャッチするほど落下が速くなる。Babka（ORB BASIC）製 |
+| star-invader.bas | 8行 | シューティング「STAR INVADER」。矢印キーで動いてスペースで撃つ。24機撃墜でクリア、3回当たるとゲームオーバー。Babka（ORB BASIC）製 |
+| math-quiz.bas | 8行 | 計算クイズ「MATH QUIZ」。計算問題に答える。10問正解でクリア、3問間違えるとゲームオーバー。Babka（ORB BASIC）製 |
+| frog-cross.bas | 8行 | 道路渡り「FROG CROSS」。カエルを跳ねさせて6車線の車をよけながら渡る。5回渡り切ればクリア。Babka（ORB BASIC）製 |
+| mine-sweep.bas | 8行 | マインスイープ「MINE SWEEP」。安全な71マスを全部開ければクリア、最初の一手は必ず安全。旗も立てられる。Babka（ORB BASIC）製 |
+| reversi.bas | 8行 | リバーシ「REVERSI」。あなたは黒、CPUは白。白を挟んでひっくり返し、最後に多い方の勝ち。置けないときはパス。Babka（ORB BASIC）製 |
+| echo-memory.bas | 8行 | 記憶ゲーム「ECHO MEMORY」。光る順番を覚えて、同じ順に矢印キーで繰り返す。Babka（ORB BASIC）製 |
+| dice-poker.bas | 8行 | ダイスポーカー「DICE POKER」。5つのサイコロをホールドして2回まで振り直し、役を作る。6ラウンドで150点以上を目指す。Babka（ORB BASIC）製 |
+| bowling.bas | 8行 | ボウリング「BOWLING」。ボールを転がしてピンを倒し、スコアを伸ばす。Babka（ORB BASIC）製 |
+| lights-out.bas | 8行 | パズル「LIGHTS OUT」。マスを押すと十字形に明かりが反転する。全部消せばクリア。Babka（ORB BASIC）製 |
 | treasure-dig.bas | 8行 | 宝掘り「TREASURE DIG」。15回掘って金3個を見つければクリア。数字は一番近い金までの距離で、赤い数字は金が近い合図。Babka（ORB BASIC）製 |
 | connect-four.bas | 8行 | 四目並べ「CONNECT FOUR」。黄色があなた、赤がCPU。列を選んで駒を落とし、先に4つ並べた方の勝ち。CPUは勝ち手・ブロックを優先して打ってくる。Babka（ORB BASIC）製 |
 | pinball.bas | 8行 | ピンボール「PINBALL」。左右フリッパーでボールを跳ね返す。バンパー50点・上ライト100点・4つ全部で+500点、3球で1500点クリア。Babka（ORB BASIC）製 |
@@ -69,7 +78,7 @@ C の10本（puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.c / 
 
 danmaku.js は、TinCLE の Web ページにある `tinclecanvas`（400×480）で動く前提のスクリプトです。単体で試す場合は、`<canvas id="tinclecanvas" width="400" height="480">` のあるページで読み込んでください。
 
-pong-rally.bas / tiny-golf.bas / maze-chase.bas / sokoban.bas / claw-catcher.bas / type-fall.bas / fruit-catch.bas / moon-lander.bas / treasure-dig.bas / connect-four.bas / pinball.bas / santa-drop.bas / ice-slide.bas / xmas-picross.bas / darts-master.bas / sea-battle.bas は Babka（ORB BASIC）のプログラムです。TinCLE + Babka のホストに `AUTOEXEC.BAS` として置いて実行します。
+pong-rally.bas / tiny-golf.bas / maze-chase.bas / sokoban.bas / claw-catcher.bas / type-fall.bas / fruit-catch.bas / moon-lander.bas / star-invader.bas / math-quiz.bas / frog-cross.bas / mine-sweep.bas / reversi.bas / echo-memory.bas / dice-poker.bas / bowling.bas / lights-out.bas / treasure-dig.bas / connect-four.bas / pinball.bas / santa-drop.bas / ice-slide.bas / xmas-picross.bas / darts-master.bas / sea-battle.bas は Babka（ORB BASIC）のプログラムです。TinCLE + Babka のホストに `AUTOEXEC.BAS` として置いて実行します。
 
 ## ライセンス
 
@@ -109,6 +118,15 @@ Short-coding is "code golf" (the game of writing the shortest code in bytes). It
 | shoot8.c | 8 lines | Shooter, "STAR DIVE". Move your ship with the arrow keys (firing is automatic) and shoot down the falling meteor ships. +10 per ship, 30 kills to clear, 3 hits and it's game over. Enemies arrive faster as your kill count rises |
 | pkshoot8.c | 8 lines | Penalty shootout, "PK SHOOTOUT". Pick left, center or right and shoot. The keeper keeps moving side to side, so aim where he isn't. Score 3 of 5 to clear it |
 | fruit-catch.bas | 8 lines | Falling-fruit catcher, "FRUIT CATCH". Move the basket left and right to catch the falling fruit. +10 per fruit, 10 catches to clear, 3 drops and it's game over. The fruit falls faster with every catch. Written in Babka (ORB BASIC) |
+| star-invader.bas | 8 lines | Shooter, "STAR INVADER". Move with the arrow keys and fire with Space. Shoot down 24 to clear it; 3 hits and it's game over. Written in Babka (ORB BASIC) |
+| math-quiz.bas | 8 lines | Math quiz, "MATH QUIZ". Answer the arithmetic questions — 10 correct to clear it, 3 wrong and it's game over. Written in Babka (ORB BASIC) |
+| frog-cross.bas | 8 lines | Road crossing, "FROG CROSS". Hop the frog across 6 lanes of cars. Cross 5 times to clear it. Written in Babka (ORB BASIC) |
+| mine-sweep.bas | 8 lines | Minesweeper, "MINE SWEEP". Open all 71 safe cells to clear it; the first open is always safe, and you can plant flags. Written in Babka (ORB BASIC) |
+| reversi.bas | 8 lines | Reversi, "REVERSI". You are black, the CPU is white. Sandwich white discs to flip them; whoever has more at the end wins. Pass when you have no move. Written in Babka (ORB BASIC) |
+| echo-memory.bas | 8 lines | Memory game, "ECHO MEMORY". Watch the flashing pads, remember the order, and repeat it with the arrow keys. Written in Babka (ORB BASIC) |
+| dice-poker.bas | 8 lines | Dice poker, "DICE POKER". Hold dice and reroll up to twice to make a hand. Aim for 150 or more over 6 rounds. Written in Babka (ORB BASIC) |
+| bowling.bas | 8 lines | Bowling, "BOWLING". Roll the ball, knock down the pins, and build your score. Written in Babka (ORB BASIC) |
+| lights-out.bas | 8 lines | Puzzle, "LIGHTS OUT". Pressing a cell toggles the lights in a plus shape. Turn them all off to clear it. Written in Babka (ORB BASIC) |
 | treasure-dig.bas | 8 lines | Treasure digging, "TREASURE DIG". Dig 15 times to find 3 pieces of gold. The number shows the distance to the nearest gold, and a red number means gold is close. Written in Babka (ORB BASIC) |
 | connect-four.bas | 8 lines | Connect Four, "CONNECT FOUR". You are yellow, the CPU is red. Pick a column and drop your disc — first to line up four wins. The CPU prefers winning moves and blocks. Written in Babka (ORB BASIC) |
 | pinball.bas | 8 lines | Pinball, "PINBALL". Keep the ball alive with the left and right flippers. Bumpers 50, top lights 100, all four lit +500; score 1500 with 3 balls to clear it. Written in Babka (ORB BASIC) |
@@ -152,7 +170,7 @@ The ten C files (puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.
 
 danmaku.js is a script meant to run on the `tinclecanvas` element (400×480) of a TinCLE Web page. To try it on its own, load it in a page that has `<canvas id="tinclecanvas" width="400" height="480">`.
 
-pong-rally.bas, tiny-golf.bas, maze-chase.bas, sokoban.bas, claw-catcher.bas, type-fall.bas, fruit-catch.bas, moon-lander.bas, treasure-dig.bas, connect-four.bas, pinball.bas, santa-drop.bas, ice-slide.bas, xmas-picross.bas, darts-master.bas and sea-battle.bas are Babka (ORB BASIC) programs. Place one as `AUTOEXEC.BAS` in a TinCLE + Babka host to run it.
+pong-rally.bas, tiny-golf.bas, maze-chase.bas, sokoban.bas, claw-catcher.bas, type-fall.bas, fruit-catch.bas, moon-lander.bas, star-invader.bas, math-quiz.bas, frog-cross.bas, mine-sweep.bas, reversi.bas, echo-memory.bas, dice-poker.bas, bowling.bas, lights-out.bas, treasure-dig.bas, connect-four.bas, pinball.bas, santa-drop.bas, ice-slide.bas, xmas-picross.bas, darts-master.bas and sea-battle.bas are Babka (ORB BASIC) programs. Place one as `AUTOEXEC.BAS` in a TinCLE + Babka host to run it.
 
 ## License
 
