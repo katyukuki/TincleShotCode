@@ -26,6 +26,7 @@ TinCLE のショートコーディング作品集です。
 | shoot8.c | 8行 | シューティング「STAR DIVE」。矢印キーで自機を動かし（弾は自動発射）、降ってくる隕石船を撃ち落とす。1機+10点、30機撃墜でクリア、3回当たるとゲームオーバー。撃墜するほど敵の出現が速くなる |
 | pkshoot8.c | 8行 | PK戦「PK SHOOTOUT」。左・真ん中・右から狙いを選んでシュート。キーパーは左右に動き続けるので、いない所を狙う。5本中3ゴールでクリア |
 | fruit-catch.bas | 8行 | 落下キャッチ「FRUIT CATCH」。カゴを左右に動かして落ちてくる果物をキャッチ。1個+10点、10個でクリア、3回落とすとゲームオーバー。キャッチするほど落下が速くなる。Babka（ORB BASIC）製 |
+| sea-battle.bas | 8行 | 海戦「SEA BATTLE」。6×6の敵海域を撃って、隠れた船3隻（3マス・2マス・2マス）を全部沈めればクリア。命中+100・撃沈+200・全滅+500。撃つたびにCPUも自分の海域を撃ち返してくる。Babka（ORB BASIC）製 |
 | moon-lander.bas | 8行 | 着陸ゲーム「MOON LANDER」。噴射で減速しながら黄色いパッドにゆっくり着陸する。5回着陸でクリア（パッドはだんだん狭くなる）、3回墜落でゲームオーバー。Babka（ORB BASIC）製 |
 
 行数は物理行（ファイルの行数そのもの）で数えています。
@@ -61,7 +62,7 @@ C の10本（puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.c / 
 
 danmaku.js は、TinCLE の Web ページにある `tinclecanvas`（400×480）で動く前提のスクリプトです。単体で試す場合は、`<canvas id="tinclecanvas" width="400" height="480">` のあるページで読み込んでください。
 
-pong-rally.bas / tiny-golf.bas / maze-chase.bas / sokoban.bas / claw-catcher.bas / type-fall.bas / fruit-catch.bas / moon-lander.bas は Babka（ORB BASIC）のプログラムです。TinCLE + Babka のホストに `AUTOEXEC.BAS` として置いて実行します。
+pong-rally.bas / tiny-golf.bas / maze-chase.bas / sokoban.bas / claw-catcher.bas / type-fall.bas / fruit-catch.bas / moon-lander.bas / sea-battle.bas は Babka（ORB BASIC）のプログラムです。TinCLE + Babka のホストに `AUTOEXEC.BAS` として置いて実行します。
 
 ## ライセンス
 
@@ -101,6 +102,7 @@ Short-coding is "code golf" (the game of writing the shortest code in bytes). It
 | shoot8.c | 8 lines | Shooter, "STAR DIVE". Move your ship with the arrow keys (firing is automatic) and shoot down the falling meteor ships. +10 per ship, 30 kills to clear, 3 hits and it's game over. Enemies arrive faster as your kill count rises |
 | pkshoot8.c | 8 lines | Penalty shootout, "PK SHOOTOUT". Pick left, center or right and shoot. The keeper keeps moving side to side, so aim where he isn't. Score 3 of 5 to clear it |
 | fruit-catch.bas | 8 lines | Falling-fruit catcher, "FRUIT CATCH". Move the basket left and right to catch the falling fruit. +10 per fruit, 10 catches to clear, 3 drops and it's game over. The fruit falls faster with every catch. Written in Babka (ORB BASIC) |
+| sea-battle.bas | 8 lines | Naval battle, "SEA BATTLE". Fire into the enemy's 6x6 sea and sink all 3 hidden ships (3, 2 and 2 cells) to clear it. +100 per hit, +200 per sinking, +500 for wiping them out. The CPU fires back into your sea after every shot. Written in Babka (ORB BASIC) |
 | moon-lander.bas | 8 lines | Lunar landing, "MOON LANDER". Fire the thruster to slow your descent and land gently on the yellow pad. 5 landings to clear (the pad gets narrower each time), 3 crashes and it's game over. Written in Babka (ORB BASIC) |
 
 Line counts are physical lines — the number of lines in the file itself.
@@ -136,7 +138,7 @@ The ten C files (puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.
 
 danmaku.js is a script meant to run on the `tinclecanvas` element (400×480) of a TinCLE Web page. To try it on its own, load it in a page that has `<canvas id="tinclecanvas" width="400" height="480">`.
 
-pong-rally.bas, tiny-golf.bas, maze-chase.bas, sokoban.bas, claw-catcher.bas, type-fall.bas, fruit-catch.bas and moon-lander.bas are Babka (ORB BASIC) programs. Place one as `AUTOEXEC.BAS` in a TinCLE + Babka host to run it.
+pong-rally.bas, tiny-golf.bas, maze-chase.bas, sokoban.bas, claw-catcher.bas, type-fall.bas, fruit-catch.bas, moon-lander.bas and sea-battle.bas are Babka (ORB BASIC) programs. Place one as `AUTOEXEC.BAS` in a TinCLE + Babka host to run it.
 
 ## License
 
