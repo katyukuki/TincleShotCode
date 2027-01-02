@@ -43,6 +43,12 @@ TinCLE のショートコーディング作品集です。
 | xmas-picross.bas | 8行 | ピクロス「XMAS PICROSS」。数字のヒントでマスをぬってクリスマスツリーを完成させる。全38マス・ミス5回まで・180秒、正解+10点／ミス-5点。Babka（ORB BASIC）製 |
 | darts-master.bas | 8行 | ダーツ「DARTS MASTER」。照準が勝手に動き回るので、タイミングよく投げる。真ん中100点・内側から50／25／10点、10本で250点以上ならクリア。投げるたびに照準が速くなる。Babka（ORB BASIC）製 |
 | sea-battle.bas | 8行 | 海戦「SEA BATTLE」。6×6の敵海域を撃って、隠れた船3隻（3マス・2マス・2マス）を全部沈めればクリア。命中+100・撃沈+200・全滅+500。撃つたびにCPUも自分の海域を撃ち返してくる。Babka（ORB BASIC）製 |
+| tank-duel.bas | 8行 | 砲撃戦「TANK DUEL」。山の向こうの敵戦車と撃ち合う。角度とパワーと風を読み、近いほど大ダメージ（最大40）。敵HP100を0にすればクリア、残りHPボーナス付き。Babka（ORB BASIC）製 |
+| horse-race.bas | 8行 | 競馬「HORSE RACE」。馬を選んで10コイン賭け、レース中は応援連打（15回まで）で加速。10レースでコイン100→140を目指す。★が多い馬ほど速いが配当は低め。Babka（ORB BASIC）製 |
+| ski-slalom.bas | 8行 | スキー「SKI SLALOM」。ゲートの間をくぐって15本クリアを目指す。真ん中を通ると+150点、木に当たる／ゲートを外すとミスで3回で終了、7本目から加速。Babka（ORB BASIC）製 |
+| mochi-pound.bas | 8行 | 餅つき「MOCHI POUND」。相方の手が餅に入っている間につくとミス。黄色のぴったりゾーンでつくとコンボが伸びて高得点。20回つければクリア、ミス3回か期限切れで終了。Babka（ORB BASIC）製 |
+| sugoroku-race.bas | 8行 | すごろく「SUGOROKU RACE」。安全なサイコロ（1〜3）か危険なサイコロ（1〜6）を選んで振り、CPUより先に30マスのゴールへ。金マス+3、ピンク-2。Babka（ORB BASIC）製 |
+| kite-flight.bas | 8行 | 凧あげ「KITE FLIGHT」。糸を引いて凧を上げ、75秒以内に星を15個あつめる。鳥に当たるとミスで3回でゲームオーバー、風向きは5秒ごとに変わる。Babka（ORB BASIC）製 |
 | moon-lander.bas | 8行 | 着陸ゲーム「MOON LANDER」。噴射で減速しながら黄色いパッドにゆっくり着陸する。5回着陸でクリア（パッドはだんだん狭くなる）、3回墜落でゲームオーバー。Babka（ORB BASIC）製 |
 
 行数は物理行（ファイルの行数そのもの）で数えています。
@@ -78,7 +84,7 @@ C の10本（puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.c / 
 
 danmaku.js は、TinCLE の Web ページにある `tinclecanvas`（400×480）で動く前提のスクリプトです。単体で試す場合は、`<canvas id="tinclecanvas" width="400" height="480">` のあるページで読み込んでください。
 
-pong-rally.bas / tiny-golf.bas / maze-chase.bas / sokoban.bas / claw-catcher.bas / type-fall.bas / fruit-catch.bas / moon-lander.bas / star-invader.bas / math-quiz.bas / frog-cross.bas / mine-sweep.bas / reversi.bas / echo-memory.bas / dice-poker.bas / bowling.bas / lights-out.bas / treasure-dig.bas / connect-four.bas / pinball.bas / santa-drop.bas / ice-slide.bas / xmas-picross.bas / darts-master.bas / sea-battle.bas は Babka（ORB BASIC）のプログラムです。TinCLE + Babka のホストに `AUTOEXEC.BAS` として置いて実行します。
+pong-rally.bas / tiny-golf.bas / maze-chase.bas / sokoban.bas / claw-catcher.bas / type-fall.bas / fruit-catch.bas / moon-lander.bas / star-invader.bas / math-quiz.bas / frog-cross.bas / mine-sweep.bas / reversi.bas / echo-memory.bas / dice-poker.bas / bowling.bas / lights-out.bas / treasure-dig.bas / connect-four.bas / pinball.bas / santa-drop.bas / ice-slide.bas / xmas-picross.bas / darts-master.bas / sea-battle.bas / tank-duel.bas / horse-race.bas / ski-slalom.bas / mochi-pound.bas / sugoroku-race.bas / kite-flight.bas は Babka（ORB BASIC）のプログラムです。TinCLE + Babka のホストに `AUTOEXEC.BAS` として置いて実行します。
 
 ## ライセンス
 
@@ -135,6 +141,12 @@ Short-coding is "code golf" (the game of writing the shortest code in bytes). It
 | xmas-picross.bas | 8 lines | Picross, "XMAS PICROSS". Fill cells from the number hints to complete the Christmas tree. 38 cells, up to 5 misses, 180 seconds; +10 per correct fill, -5 per miss. Written in Babka (ORB BASIC) |
 | darts-master.bas | 8 lines | Darts, "DARTS MASTER". The aim wanders on its own, so throw with good timing. Bullseye 100, then 50/25/10 from the inside; 250 or more with 10 darts clears it. The aim gets faster with every throw. Written in Babka (ORB BASIC) |
 | sea-battle.bas | 8 lines | Naval battle, "SEA BATTLE". Fire into the enemy's 6x6 sea and sink all 3 hidden ships (3, 2 and 2 cells) to clear it. +100 per hit, +200 per sinking, +500 for wiping them out. The CPU fires back into your sea after every shot. Written in Babka (ORB BASIC) |
+| tank-duel.bas | 8 lines | Artillery duel, "TANK DUEL". Trade shots with an enemy tank across a mountain. Read the angle, power and wind — closer hits deal more damage (max 40). Bring the enemy's 100 HP to zero to clear it, with a remaining-HP bonus. Written in Babka (ORB BASIC) |
+| horse-race.bas | 8 lines | Horse racing, "HORSE RACE". Pick a horse, bet 10 coins, and cheer-mash (up to 15 times) to speed it up during the race. Grow 100 coins to 140 over 10 races. More stars means faster but lower payouts. Written in Babka (ORB BASIC) |
+| ski-slalom.bas | 8 lines | Skiing, "SKI SLALOM". Thread the gates and clear 15 of them. Passing through the center scores +150; hitting a tree or missing a gate is a miss, 3 misses ends it, and it speeds up from the 7th gate. Written in Babka (ORB BASIC) |
+| mochi-pound.bas | 8 lines | Mochi pounding, "MOCHI POUND". Pounding while your partner's hand is in the mochi is a miss. Hit the yellow perfect zone to build your combo for big points. Pound 20 times to clear it; 3 misses or letting it cool ends the game. Written in Babka (ORB BASIC) |
+| sugoroku-race.bas | 8 lines | Board race, "SUGOROKU RACE". Choose the safe die (1-3) or the risky die (1-6) and race the CPU to the goal 30 cells away. Gold cells +3, pink cells -2. Written in Babka (ORB BASIC) |
+| kite-flight.bas | 8 lines | Kite flying, "KITE FLIGHT". Pull the string to lift your kite and collect 15 stars within 75 seconds. Hitting a bird is a miss — 3 misses and it's game over — and the wind changes every 5 seconds. Written in Babka (ORB BASIC) |
 | moon-lander.bas | 8 lines | Lunar landing, "MOON LANDER". Fire the thruster to slow your descent and land gently on the yellow pad. 5 landings to clear (the pad gets narrower each time), 3 crashes and it's game over. Written in Babka (ORB BASIC) |
 
 Line counts are physical lines — the number of lines in the file itself.
@@ -170,7 +182,7 @@ The ten C files (puzzle.c / rpg.c / mysterypuzzle.c / fps8.c / needle8.c / pary.
 
 danmaku.js is a script meant to run on the `tinclecanvas` element (400×480) of a TinCLE Web page. To try it on its own, load it in a page that has `<canvas id="tinclecanvas" width="400" height="480">`.
 
-pong-rally.bas, tiny-golf.bas, maze-chase.bas, sokoban.bas, claw-catcher.bas, type-fall.bas, fruit-catch.bas, moon-lander.bas, star-invader.bas, math-quiz.bas, frog-cross.bas, mine-sweep.bas, reversi.bas, echo-memory.bas, dice-poker.bas, bowling.bas, lights-out.bas, treasure-dig.bas, connect-four.bas, pinball.bas, santa-drop.bas, ice-slide.bas, xmas-picross.bas, darts-master.bas and sea-battle.bas are Babka (ORB BASIC) programs. Place one as `AUTOEXEC.BAS` in a TinCLE + Babka host to run it.
+pong-rally.bas, tiny-golf.bas, maze-chase.bas, sokoban.bas, claw-catcher.bas, type-fall.bas, fruit-catch.bas, moon-lander.bas, star-invader.bas, math-quiz.bas, frog-cross.bas, mine-sweep.bas, reversi.bas, echo-memory.bas, dice-poker.bas, bowling.bas, lights-out.bas, treasure-dig.bas, connect-four.bas, pinball.bas, santa-drop.bas, ice-slide.bas, xmas-picross.bas, darts-master.bas, sea-battle.bas, tank-duel.bas, horse-race.bas, ski-slalom.bas, mochi-pound.bas, sugoroku-race.bas and kite-flight.bas are Babka (ORB BASIC) programs. Place one as `AUTOEXEC.BAS` in a TinCLE + Babka host to run it.
 
 ## License
 
